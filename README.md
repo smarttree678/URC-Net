@@ -27,6 +27,7 @@ You can directly specify your image path in the file, run the following code, an
     * Run './datasets/sync_project_frames_multi_threads.m' to get synchronized data. (need Matlab)  
     (It shoud make **'`./datasets/NYU_Depth_V2/sync/....`'**).  
 * Or, you can directly download whole 'sync' folder from Minsoo Song's Google drive **[Link](https://drive.google.com/file/d/106oW6C7dfLHQYCNXZw9pn9q61ewNIZV1/view?usp=sharing)** into **'`./datasets/NYU_Depth_V2/`'**
+** Thank the author for the great work
 
 **2. Testing set**  
     Download official nyu_depth_v2_labeled.mat and extract image files from the mat file.
